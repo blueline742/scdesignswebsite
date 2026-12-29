@@ -1,0 +1,14 @@
+# Old pages with old prices, now replaced
+/tradesman-websites         /web-design-for-tradesmen-liverpool  301!
+/tradesman-websites.html    /web-design-for-tradesmen-liverpool  301!
+/tradesman-landing          /  301!
+/tradesman-landing.html     /  301!
+/index-old                  /  301!
+/index-old.html             /  301!
+/website-design             /  301!
+/website-design.html        /  301!
+/facebook-landing           /  301!
+/facebook-landing.html      /  301!
+
+# Private working notes, never show these to visitors
+/notes/*                    /404.html  404!
