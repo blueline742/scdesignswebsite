@@ -806,6 +806,17 @@ figcaption b {
     max-width: 760px;
 }
 
+.policy h2 {
+    margin-top: 44px;
+    font-size: 1.45rem;
+}
+
+.policy h2 + p,
+.policy p + p,
+.policy ul + p {
+    margin-top: 14px;
+}
+
 .narrow fieldset {
     margin: 32px 0 0;
     padding: 0;
@@ -967,8 +978,11 @@ figcaption b {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .links .btn {
+    .links .btn,
+    .msg .btn {
         width: 100%;
+        padding-right: 16px;
+        padding-left: 16px;
         white-space: normal;
     }
 
