@@ -295,13 +295,13 @@ a {
     letter-spacing: 2px;
 }
 
-/* The astronaut stands on the form */
-.form-stand {
+/* The astronaut stands on the message card */
+.chat-stand {
     position: relative;
     padding-top: 118px;
 }
 
-.form-stand .astro {
+.chat-stand .astro {
     position: absolute;
     top: 0;
     right: 28px;
@@ -309,8 +309,8 @@ a {
     height: 127px;
 }
 
-/* Forms */
-.card-form {
+/* Message card */
+.chat-card {
     position: relative;
     padding: clamp(22px, 3vw, 32px);
     border-radius: 16px;
@@ -318,58 +318,16 @@ a {
     color: var(--text);
 }
 
-.card-form h2 {
+.chat-card h2 {
     font-size: 1.6rem;
 }
 
-.card-form > p,
-.form-intro {
+.chat-card > p {
     margin-top: 6px;
     color: var(--muted);
 }
 
-.field {
-    margin-top: 13px;
-}
-
-.field label {
-    display: block;
-    margin-bottom: 6px;
-    color: var(--ink);
-    font-weight: 600;
-    font-size: 1rem;
-}
-
-.field label span {
-    color: var(--muted);
-    font-weight: 400;
-}
-
-.field input,
-.field textarea {
-    width: 100%;
-    min-height: 50px;
-    padding: 12px 14px;
-    border: 1.5px solid #a9a1c2;
-    border-radius: 8px;
-    background: #fff;
-    color: var(--ink);
-    font: inherit;
-}
-
-.field textarea {
-    min-height: 110px;
-    resize: vertical;
-}
-
-.field input:focus,
-.field textarea:focus {
-    border-color: var(--violet);
-    outline: 3px solid rgba(90, 47, 194, 0.25);
-    outline-offset: 0;
-}
-
-.card-form .btn {
+.chat-card .btn {
     width: 100%;
     margin-top: 20px;
 }
@@ -378,23 +336,6 @@ a {
     margin-top: 12px;
     color: var(--muted);
     font-size: 0.92rem;
-}
-
-.trap {
-    display: none;
-}
-
-.form-error {
-    margin-top: 14px;
-    padding: 12px 14px;
-    border-radius: 8px;
-    background: #fdecea;
-    color: #8c1d18;
-    font-weight: 600;
-}
-
-.sent p {
-    margin-top: 10px;
 }
 
 /* Work */
@@ -712,9 +653,9 @@ figcaption b {
 
 .contact .wrap {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(320px, 480px);
+    grid-template-columns: minmax(0, 1.4fr) minmax(280px, 1fr);
     gap: clamp(32px, 6vw, 80px);
-    align-items: start;
+    align-items: center;
 }
 
 .contact-text > p {
@@ -722,16 +663,17 @@ figcaption b {
     font-size: 1.125rem;
 }
 
-.contact-text .ticks {
-    margin-top: 32px;
-}
-
-.contact-text .ticks li::before {
-    border-color: var(--orange);
-}
-
-.contact-text .msg {
+.contact-text .btn {
     margin-top: 28px;
+}
+
+.contact .ticks {
+    margin-top: 0;
+    font-size: 1.125rem;
+}
+
+.contact .ticks li::before {
+    border-color: var(--orange);
 }
 
 /* Other services */
@@ -817,46 +759,6 @@ figcaption b {
     margin-top: 14px;
 }
 
-.narrow fieldset {
-    margin: 32px 0 0;
-    padding: 0;
-    border: 0;
-}
-
-.narrow legend {
-    padding: 0;
-    color: var(--ink);
-    font-size: 1.3rem;
-    font-weight: 800;
-}
-
-.choices {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.choices label {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    min-height: 46px;
-    margin: 0;
-    padding: 8px 16px;
-    border: 1.5px solid #a9a1c2;
-    border-radius: 8px;
-    cursor: pointer;
-}
-
-.choices input {
-    width: 20px;
-    min-height: 20px;
-    height: 20px;
-    margin: 0;
-    padding: 0;
-    accent-color: var(--violet);
-}
-
 /* Footer */
 .foot {
     padding: 44px 0;
@@ -910,8 +812,7 @@ figcaption b {
         gap: 28px;
     }
 
-    .form-stand,
-    .contact .card-form,
+    .chat-stand,
     .quote {
         width: 100%;
         max-width: 560px;
@@ -958,12 +859,12 @@ figcaption b {
         margin-top: 18px;
     }
 
-    /* No room for him on a phone: the form matters more */
-    .form-stand {
+    /* No room for him on a phone: the message button matters more */
+    .chat-stand {
         padding-top: 0;
     }
 
-    .form-stand .astro {
+    .chat-stand .astro {
         display: none;
     }
 
@@ -979,7 +880,7 @@ figcaption b {
     }
 
     .links .btn,
-    .msg .btn {
+    .contact .btn {
         width: 100%;
         padding-right: 16px;
         padding-left: 16px;
@@ -993,16 +894,14 @@ figcaption b {
         left: 0;
         z-index: 60;
         display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 10px;
         padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
         border-top: 1px solid var(--line);
         background: #fff;
         transition: transform 0.2s ease;
     }
 
-    .bar .btn {
-        padding: 10px 8px;
+    .has-bar .call-top {
+        display: none;
     }
 
     .bar.away {

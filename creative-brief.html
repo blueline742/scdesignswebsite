@@ -20,8 +20,7 @@
             <a href="/" class="brand"><img src="/img/mascot.webp" alt="" width="281" height="359"> Stellar Core Designs</a>
             <nav class="menu" aria-label="Main">
                 <a href="/">Home</a>
-                <a href="https://m.me/stellarcoredesigns" target="_blank" rel="noopener">Message us</a>
-                <a href="/#contact" class="btn">Get a call back</a>
+                <a href="https://m.me/stellarcoredesigns" target="_blank" rel="noopener" class="btn">Message us</a>
             </nav>
             <a href="https://m.me/stellarcoredesigns" target="_blank" rel="noopener" class="btn call-top"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-8.6L6 22v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg> Message</a>
         </div>
@@ -31,64 +30,20 @@
         <section class="section">
             <div class="wrap">
                 <div class="narrow">
-                    <h1>Tell us about your logo</h1>
-                    <p class="lead">Thanks for your order. This is the last step: a few questions so we can design something that suits you.</p>
-                    <form action="https://api.web3forms.com/submit" method="POST">
-                        <input type="hidden" name="access_key" value="94334b62-6636-4d1a-89cb-a99e42e401a7">
-                        <input type="hidden" name="redirect" value="https://stellarcoredesigns.com/thank-you">
-                        <input type="hidden" name="subject" value="New Logo Design Creative Brief Submitted">
-                        <fieldset>
-                        <legend>Your business</legend>
-                        <div class="field">
-                            <label for="company-name">Business name, exactly as you want it on the logo</label>
-                            <input type="text" id="company-name" name="company_name" required>
-                        </div>
-                        <div class="field">
-                            <label for="tagline">Tagline <span>(optional)</span></label>
-                            <input type="text" id="tagline" name="tagline">
-                        </div>
-                        <div class="field">
-                            <label for="industry">What does your business do?</label>
-                            <input type="text" id="industry" name="industry" required>
-                        </div>
-                        <div class="field">
-                            <label for="target-audience">Who are your customers?</label>
-                            <textarea id="target-audience" name="target_audience" rows="3" required></textarea>
-                        </div>
-                        <div class="field">
-                            <label for="contact-email">Email address to send your designs to</label>
-                            <input type="email" autocomplete="email" id="contact-email" name="email" required>
-                        </div>
-                        </fieldset>
-                        <fieldset>
-                        <legend>The look</legend>
-                        <div class="field">
-                            <p class="form-intro">Pick any styles you like</p>
-                            <div class="choices">
-                                <label><input type="checkbox" name="style[]" value="Modern"> Modern</label>
-                                <label><input type="checkbox" name="style[]" value="Minimalist"> Minimalist</label>
-                                <label><input type="checkbox" name="style[]" value="Classic"> Classic</label>
-                                <label><input type="checkbox" name="style[]" value="Playful"> Playful</label>
-                                <label><input type="checkbox" name="style[]" value="Luxury"> Luxury</label>
-                                <label><input type="checkbox" name="style[]" value="Bold"> Bold</label>
-                            </div>
-                        </div>
-                        <div class="field">
-                            <label for="colors">Colours you want <span>(optional)</span></label>
-                            <input type="text" id="colors" name="colors">
-                        </div>
-                        <div class="field">
-                            <label for="inspiration">Links to any logos you like <span>(optional)</span></label>
-                            <textarea id="inspiration" name="inspiration" rows="3"></textarea>
-                        </div>
-                        <div class="field">
-                            <label for="notes">Anything else, such as symbols to use or avoid <span>(optional)</span></label>
-                            <textarea id="notes" name="notes" rows="3"></textarea>
-                        </div>
-                        </fieldset>
-                        <p class="after"><button type="submit" class="btn">Send my brief</button></p>
-                        <p class="small">We only use your answers to design your logo. <a href="/privacy">Privacy</a></p>
-                    </form>
+                    <h1>One last step: your logo brief</h1>
+                    <p class="lead">Thanks for your order. The button opens Messenger with these questions ready. Add your answers and send it over.</p>
+                    <ul class="ticks">
+                        <li>Business name, exactly as you want it on the logo</li>
+                        <li>Tagline, if you have one</li>
+                        <li>What your business does</li>
+                        <li>Who your customers are</li>
+                        <li>Styles you like, such as modern, classic, playful or bold</li>
+                        <li>Colours you want</li>
+                        <li>Links to any logos you like</li>
+                        <li>Anything to use or avoid</li>
+                    </ul>
+                    <div class="links"><a href="https://m.me/stellarcoredesigns?text=Hi%2C%20I%27ve%20ordered%20a%20logo.%20Here%27s%20my%20brief.%0A%0ABusiness%20name%3A%20%0ATagline%3A%20%0AWhat%20we%20do%3A%20%0AOur%20customers%3A%20%0AStyles%20I%20like%3A%20%0AColours%3A%20%0ALogos%20I%20like%3A%20%0AAnything%20else%3A%20" target="_blank" rel="noopener" class="btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-8.6L6 22v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg> Send my brief on Messenger</a></div>
+                    <p class="small">If the questions don't appear, just answer the list above. We'll send your first designs within 48 hours of getting your brief.</p>
                 </div>
             </div>
         </section>
@@ -129,6 +84,8 @@
         }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
         fbq('init', '4114775495462340');
         fbq('track', 'PageView');
+        // Logo order completed
+        fbq('track', 'Purchase', { value: 49.00, currency: 'GBP' });
     </script>
 </body>
 

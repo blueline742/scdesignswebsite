@@ -9,6 +9,8 @@
 /website-design.html        /  301!
 /facebook-landing           /  301!
 /facebook-landing.html      /  301!
+/thank-you                  /creative-brief  301!
+/thank-you.html             /creative-brief  301!
 
 # Private working notes, never show these to visitors
 /notes/*                    /404.html  404!
